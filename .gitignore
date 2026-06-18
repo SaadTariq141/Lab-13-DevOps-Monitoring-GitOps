@@ -1,0 +1,15 @@
+# Minikube binary
+minikube-linux-amd64
+
+# Kubernetes files
+*.kube
+
+# Docker files
+*.tar
+*.img
+
+# Linux downloads
+Downloads/
+
+# Temporary files
+*.log
